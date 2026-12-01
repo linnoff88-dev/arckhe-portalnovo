@@ -1,16 +1,5 @@
-﻿# PortalNovo
+[![arckhe-portalnovo — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-portalnovo/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# PortalNovo
 
 Portal application project.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
